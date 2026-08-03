@@ -34,6 +34,11 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Curve Connector")
 	float MinTangent = 30.0f;
 
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category="Curve Connector")
+	bool bAutoFitCanvasSlot = true;
+
+	void UpdateCanvasSlotToFitCurve();
+
 	virtual void ReleaseSlateResources(bool bReleaseChildren) override;
 
 #if WITH_EDITOR
